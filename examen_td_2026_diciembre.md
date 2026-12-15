@@ -12,7 +12,7 @@ B) Elasticidad rápida
 C) Uso medido de los recursos  
 D) Hardware dedicado de forma permanente para cada cliente  
 
-**Respuestas correctas:** 
+**Respuestas correctas:A,B,C** 
 
 ---
 
@@ -22,7 +22,7 @@ B) FaaS
 C) SaaS  
 D) Cloud Storage  
 
-**Respuestas correctas:**
+**Respuestas correctas:A,B**
 
 ---
 
@@ -32,7 +32,7 @@ B) Un rol es una colección de permisos.
 C) Una cuenta de servicio puede ser un principal.  
 D) IAM está limitado únicamente a los recursos de red.  
 
-**Respuestas correctas:** 
+**Respuestas correctas:A,B,C** 
 
 ---
 
