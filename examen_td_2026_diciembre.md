@@ -205,7 +205,7 @@ D) ConfigMap
 * C) Los runners alojados en GitHub conservan archivos entre ejecuciones.
 * D) Un workflow solo puede usar acciones creadas por GitHub.
 
-**Respuestas correctas:**
+**Respuestas correctas:A,B**
 
 ---
 
