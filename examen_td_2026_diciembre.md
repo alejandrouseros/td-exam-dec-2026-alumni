@@ -42,7 +42,7 @@ B) Se identifican mediante una dirección de correo electrónico.
 C) Pueden recibir permisos sobre recursos.  
 D) Solo pueden ser utilizadas por usuarios humanos.  
 
-**Respuestas correctas:** 
+**Respuestas correctas:A,B,C** 
 
 ---
 
@@ -52,7 +52,7 @@ B) `gcloud compute ssh VM_NAME`
 C) `gcloud projects list`  
 D) `gcloud auth login`  
 
-**Respuestas correctas:** 
+**Respuestas correctas:A,B** 
 
 ---
 
@@ -62,7 +62,7 @@ B) Las VPC proporcionan capacidades de firewall.
 C) Diferentes VPC están aisladas lógicamente entre sí.  
 D) Una subred puede abarcar múltiples regiones.  
 
-**Respuestas correctas:**
+**Respuestas correctas:A,B,C**
 
 ---
 
@@ -72,7 +72,7 @@ B) Shared VPC
 C) Cloud Storage  
 D) Cloud SQL  
 
-**Respuestas correctas:**
+**Respuestas correctas:A,B**
 
 ---
 
@@ -82,7 +82,7 @@ B) Los contenedores son más ligeros que las máquinas virtuales.
 C) Los contenedores requieren un container runtime.  
 D) Las imágenes de contenedor se convierten en contenedores durante la ejecución.  
 
-**Respuestas correctas:**
+**Respuestas correctas:B,D**
 
 ---
 
@@ -93,7 +93,7 @@ B) TCP Socket
 C) ICMP Ping  
 D) Exec  
 
-**Respuestas correctas:**
+**Respuestas correctas:A,B,D**
 
 ---
 
@@ -104,7 +104,7 @@ B) ReplicaSet
 C) StatefulSet  
 D) ConfigMap  
 
-**Respuesta correcta:**
+**Respuesta correcta:C**
 
 ---
 
@@ -115,7 +115,7 @@ D) ConfigMap
 * C) `terraform destroy` elimina los recursos gestionados en el estado.
 * D) `terraform plan` aplica cambios en la nube sin pedir confirmación.
 
-**Respuesta correcta:**
+**Respuesta correcta:A,B,C**
 
 ---
 
@@ -126,7 +126,7 @@ D) ConfigMap
 * C) Permite configurar límites de CPU y memoria por revisión.
 * D) Puede ejecutar contenedores sin estado activados por peticiones HTTP.
 
-**Respuesta correcta:**
+**Respuesta correcta:A**
 
 ---
 
@@ -138,7 +138,7 @@ D) ConfigMap
 * C) `Histogram` almacena únicamente cadenas de texto de los logs.
 * D) `Summary` elimina la necesidad de calcular percentiles.
 
-**Respuestas correctas:**
+**Respuestas correctas:A,B**
 
 ---
 
@@ -149,7 +149,7 @@ D) ConfigMap
 * C) El contexto `secrets` permite acceder a credenciales cifradas.
 * D) Los workflows solo se disparan mediante eventos `push`.
 
-**Respuestas correctas:**
+**Respuestas correctas:A,C**
 
 ---
 
@@ -161,7 +161,7 @@ D) ConfigMap
 * C) Exporta logs a Cloud Storage o BigQuery mediante sumideros.
 * D) Exige instalar agentes externos en Cloud Run para capturar logs.
 
-**Respuesta correcta:** 
+**Respuesta correcta:D** 
 
 ---
 
