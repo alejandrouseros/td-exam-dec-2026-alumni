@@ -4,7 +4,7 @@
 * No penalizan las respuestas incorrectas.
 * Todas las preguntas pueden tener **una,dos o tres respuestas válidas**, siendo necesario marcar todas las opciones correctas para obtener la puntuación de la misma.
 
----
+---Test Alejandro Useros
 
 ### 1. ¿Cuáles de las siguientes son características fundamentales del Cloud Computing?
 A) Acceso bajo demanda  
