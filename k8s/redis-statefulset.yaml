@@ -5,7 +5,7 @@ metadata:
   labels:
     app: redis
 spec:
-  serviceName: [placeholder]
+  serviceName: storage
   replicas: 2
   selector:
     matchLabels:
