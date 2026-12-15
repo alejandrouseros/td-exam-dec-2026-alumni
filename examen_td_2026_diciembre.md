@@ -172,7 +172,7 @@ D) ConfigMap
 * C) `terraform get` descarga los módulos referenciados en el código.
 * D) Los proveedores se ejecutan dentro del navegador del usuario.
 
-**Respuesta correcta:** 
+**Respuesta correcta:D** 
 
 ---
 
@@ -183,7 +183,7 @@ D) ConfigMap
 * C) `git reset --soft` mantiene los cambios en el área de preparación.
 * D) `git revert` reescribe el historial eliminando commits anteriores.
 
-**Respuesta correcta:** 
+**Respuesta correcta:D** 
 
 ---
 
@@ -194,7 +194,7 @@ D) ConfigMap
 * C) Cloud Functions 2.ª gen soporta tráfico dividido por revisiones.
 * D) Eventarc enruta eventos desde servicios de GCP hacia Cloud Run.
 
-**Respuesta correcta:**
+**Respuesta correcta:B**
 
 ---
 
@@ -216,5 +216,5 @@ D) ConfigMap
 * C) `git push -u` vincula la rama local con su rama remota.
 * D) `git clone` descarga únicamente el último commit sin historial.
 
-**Respuesta correcta:**
+**Respuesta correcta:D**
 
