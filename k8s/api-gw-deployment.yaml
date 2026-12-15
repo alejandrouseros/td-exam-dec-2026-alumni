@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: api-gw
-          image: [placeholder]
+          image: grc.io/imat-td-20206-202307631/deploy:latest
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
